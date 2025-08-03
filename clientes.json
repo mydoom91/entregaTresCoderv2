@@ -1,0 +1,12 @@
+[
+  { "nombre": "Matías", "apellido": "Cicchitti", "documento": 36169230, "edad": 34, "tipo": "Obra Social" },
+  { "nombre": "Carlos", "apellido": "Romero", "documento": 37169231, "edad": 33, "tipo": "Particular" },
+  { "nombre": "María", "apellido": "Pistone", "documento": 38169232, "edad": 32, "tipo": "Obra Social" },
+  { "nombre": "Claudio", "apellido": "Costare", "documento": 39169233, "edad": 31, "tipo": "Particular" },
+  { "nombre": "Lucía", "apellido": "Fernández", "documento": 40169234, "edad": 29, "tipo": "Obra Social" },
+  { "nombre": "Federico", "apellido": "Gómez", "documento": 41169235, "edad": 40, "tipo": "Particular" },
+  { "nombre": "Paula", "apellido": "Suárez", "documento": 42169236, "edad": 27, "tipo": "Obra Social" },
+  { "nombre": "Martín", "apellido": "Torres", "documento": 43169237, "edad": 45, "tipo": "Particular" },
+  { "nombre": "Valentina", "apellido": "Rojas", "documento": 44169238, "edad": 26, "tipo": "Obra Social" },
+  { "nombre": "Diego", "apellido": "Ramírez", "documento": 45169239, "edad": 50, "tipo": "Particular" }
+]
